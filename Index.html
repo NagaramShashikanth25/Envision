@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Photography Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Photography Portfolio</h1>
+
+    <h3>Category Filters</h3>
+
+    <button onclick="filterImages('all')">All</button>
+    <button onclick="filterImages('nature')">Nature</button>
+    <button onclick="filterImages('architecture')">Architecture</button>
+    <button onclick="filterImages('portrait')">Portrait</button>
+
+    <h3>Gallery</h3>
+
+    <div id="gallery">
+
+        <figure data-category="nature">
+            <img data-src="images/nature.png"
+                 alt="Nature" width="200">
+            <figcaption>Beautiful Nature</figcaption>
+        </figure>
+
+        <figure data-category="architecture">
+            <img data-src="images/architecture.png"
+                 alt="Architecture" width="200">
+            <figcaption>Modern Architecture</figcaption>
+        </figure>
+
+        <figure data-category="portrait">
+            <img data-src="images/portrait.png"
+                 alt="Portrait" width="200">
+            <figcaption>Portrait Photography</figcaption>
+        </figure>
+
+        <figure data-category="nature">
+            <img data-src="images/forest.png"
+                 alt="Forest" width="200">
+            <figcaption>Green Forest</figcaption>
+        </figure>
+
+    </div>
+
+    <h3>Image Viewer</h3>
+
+    <div id="lightbox" hidden>
+
+        <button onclick="closeBox()">Close</button>
+
+        <button onclick="changeImage(-1)">Previous</button>
+
+        <img id="bigImage" width="400">
+
+        <button onclick="changeImage(1)">Next</button>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
